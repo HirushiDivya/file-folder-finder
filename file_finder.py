@@ -50,6 +50,7 @@ class UniversalFinderApp:
         # Sort state: False = Relevance, True + False = A->Z, True + True = Z->A
         self.sort_by_name = False
         self.sort_descending = False
+        
 
         self._setup_styles()
         self._build_ui()
